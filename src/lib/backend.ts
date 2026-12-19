@@ -2,7 +2,7 @@
  * Origem dos dados da aplicação.
  *
  * "demo": dados fictícios guardados neste dispositivo (nenhum dado real é lido ou escrito).
- * "supabase": projecto Supabase existente do utilizador, ligado pela integração Supabase do Lovable.
+ * "supabase": projecto Supabase existente do utilizador.
  *
  * Só muda para "supabase" depois de a integração estar ligada e de o schema real ter sido
  * inspeccionado — ver docs/INTEGRACOES.md.
